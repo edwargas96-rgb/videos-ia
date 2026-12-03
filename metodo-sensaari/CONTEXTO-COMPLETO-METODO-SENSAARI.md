@@ -1,5 +1,16 @@
 # CONTEXTO COMPLETO — MÉTODO SENSAARI (pra colar em outra conversa)
 
+## 0. REGRAS DO USUÁRIO (ler antes de escrever qualquer roteiro)
+- **Nunca reclamar do cliente.** Nada de "cliente que chegue no horário", "cliente atrasado" ou qualquer fala que pareça crítica a cliente.
+- **Não usar "Quem é mais provável de…"** e **nunca usar "Faz o J de… Joinville!"**.
+- **Indústria/fábrica sempre de forma indireta:** piada com linguagem de peão (vale, turno, marmita, intervalo, bater o ponto, EPI, ônibus cedo), **sem dizer "o cliente trabalha na fábrica"**.
+- **Nada de terminar em convite/propaganda** ("vem pra cá", "passa aqui", "te espero").
+- **Objetos: só o que sempre tem na sala** (futon, gel, toalha, celular, copo d'água, papel e caneta, gorro de Natal) ou sem objeto. Não contar com objeto de fora (guarda-chuva, balão etc.).
+- **Duplo sentido na medida:** claro o bastante pra entender, sem pesar.
+- **As três sempre na mesma quantidade** (solos iguais e aparições iguais).
+- Roteiro tem que ter começo, meio e fim claros (nada "perdido" ou confuso).
+- Formato de entrega preferido: título · quem · duração, cenário em itálico, falas com o nome em negrito, sem legenda do post (a menos que peça).
+
 ## 1. Quem sou eu e qual é o projeto
 - Sou social media. Já trabalhei com a matriz da Sensaari (Curitiba) e agora cuido da unidade de **Joinville**.
 - Sensaari = casa de massagem. Perfil da matriz: **@metodosensaari** (Instagram, ~135 mil seguidores, ~509 posts, chefe: @ge.yamanaka). Perfil de Joinville: **@metodosensaari.joinville**.
