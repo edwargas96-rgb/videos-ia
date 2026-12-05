@@ -7,6 +7,8 @@
 - **Convite/agendamento com moderação:** o problema não é o convite, é a repetição. Em cada lote, só **1 ou 2 vídeos** reforçam que o agendamento é pelo link da bio. Os outros terminam em piada ou pergunta.
 - **Objetos: só o que sempre tem na sala** (futon, gel, toalha, celular, copo d'água, papel e caneta, gorro de Natal) ou sem objeto. Não contar com objeto de fora (guarda-chuva, balão etc.).
 - **Duplo sentido na medida:** claro o bastante pra entender, sem pesar.
+- **Público de alto poder aquisitivo** (sessão na faixa de R$ 800): evitar referências que não combinam com esse cliente, como ônibus. Indústria pode aparecer de forma indireta, sem cara de "peão pobre".
+- **POVs são gravados com óculos Ray-Ban Meta** (visão em primeira pessoa de quem usa os óculos). Não é vlog.
 - **As três sempre na mesma quantidade** (solos iguais e aparições iguais).
 - Roteiro tem que ter começo, meio e fim claros (nada "perdido" ou confuso).
 - Formato de entrega preferido: título · quem · duração, cenário em itálico, falas com o nome em negrito, sem legenda do post (a menos que peça).
