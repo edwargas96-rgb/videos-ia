@@ -141,7 +141,7 @@ Extras (só se der tempo): mais 2 solos da Kali, que deixam a divisão mais equi
 - *(pausa)* **Safira:** "Lá fora pode estar caindo o mundo."
 - *(piscadinha)* **Safira:** "Aqui dentro é sempre verão: ar quentinho, gel quentinho e toalha quentinha."
 
-## LIA *(falas curtas)*
+## LIA
 
 ### 10. O feedback do cliente
 **Lia · ~15s · celular, sacola de presente**
