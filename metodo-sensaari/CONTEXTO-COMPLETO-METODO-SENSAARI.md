@@ -17,6 +17,9 @@
 - **Nada de piada que passe a ideia de que elas trabalham demais ou estão exaustas** (sem intervalo, dormindo de cansaço etc.).
 - **Quando vários vídeos têm o mesmo tema, cada um precisa de uma estrutura diferente** (não repetir a mesma fórmula com outra menina).
 - **Vídeos de agendamento:** lembrar que o cliente **escolhe a terapeuta**, e falar "com discrição" sussurrando.
+- **Clima de Joinville:** chove muito, quase sempre nublado e com cara de dia triste, igual Curitiba. Bom gancho de piada e de contraste com o "aqui dentro é quentinho".
+- **Duração:** o vídeo precisa ter uns 10 segundos ou mais. Mesmo nos roteiros da Lia, com palavras fáceis, não pode ficar curto demais (5 segundos não serve).
+- **Safira é a "nova"** de Joinville: dá pra usar a Kali explicando as coisas pra ela.
 - **As três sempre na mesma quantidade** (solos iguais e aparições iguais).
 - Roteiro tem que ter começo, meio e fim claros (nada "perdido" ou confuso).
 - Formato de entrega preferido: título · quem · duração, cenário em itálico, falas com o nome em negrito, sem legenda do post (a menos que peça).
