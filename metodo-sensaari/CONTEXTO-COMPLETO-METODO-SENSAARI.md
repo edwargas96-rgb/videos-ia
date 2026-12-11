@@ -12,6 +12,11 @@
 - **Lia: falas curtas e fáceis.** Ela tem dificuldade com falas longas e fala meio enrolado. Sempre dar pra ela vídeos simples, de fala e de ação (frases curtas, mais reação e expressão do que texto).
 - **Gravação a cada 15 dias. Mínimo de 17 vídeos por gravação** (15 pros 15 dias + 2 de gaveta). O que for gravado a mais é lucro. **Sempre entregar mais roteiros que o mínimo (entre 20 e 25)**, pra ter sobra caso algum roteiro não agrade ou alguma menina não queira gravar. O roteiro precisa estar equilibrado entre as três, mas quando um vídeo é real (ex.: presente que a Lia ganhou de verdade) pode desequilibrar um pouco.
 - **Ordem de prioridade na gravação:** primeiro os POVs, depois os solos (no mínimo 3 de cada menina), depois duplas e trio, por último reservas.
+- **Nada de panetone** (já foi usado demais).
+- **Não deixar a Lia com papel de boba** (cair, se perder, ficar perdida). Ela pode ser a inocente e a doce, nunca a boba.
+- **Nada de piada que passe a ideia de que elas trabalham demais ou estão exaustas** (sem intervalo, dormindo de cansaço etc.).
+- **Quando vários vídeos têm o mesmo tema, cada um precisa de uma estrutura diferente** (não repetir a mesma fórmula com outra menina).
+- **Vídeos de agendamento:** lembrar que o cliente **escolhe a terapeuta**, e falar "com discrição" sussurrando.
 - **As três sempre na mesma quantidade** (solos iguais e aparições iguais).
 - Roteiro tem que ter começo, meio e fim claros (nada "perdido" ou confuso).
 - Formato de entrega preferido: título · quem · duração, cenário em itálico, falas com o nome em negrito, sem legenda do post (a menos que peça).
