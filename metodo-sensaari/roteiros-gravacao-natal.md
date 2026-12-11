@@ -5,9 +5,9 @@
 
 **Mínimo: 17 vídeos.** Aqui tem 23. O que sair a mais vai pra gaveta.
 
-1. **Prioridade 1 — Pedidos do João (sala):** WhatsApp, agendamento, Natal e Ano Novo (vídeos 1 a 7)
+1. **Prioridade 1 — Na sala:** WhatsApp, agendamento, Natal e Ano Novo (vídeos 1 a 7)
 2. **Prioridade 2 — Datas:** Feliz Natal e Feliz Ano Novo (vídeos 8 e 9)
-3. **Prioridade 3 — Pedidos do João (rua):** cartão com QR Code e "somos reais" (vídeos 10 a 13)
+3. **Prioridade 3 — Na rua:** cartão com QR Code e "somos reais" (vídeos 10 a 13)
 4. **Prioridade 4 — Humor de fim de ano:** solos, duplas e trio (vídeos 14 a 23)
 
 | | Solos | Duplas | Com as três | Total |
@@ -29,7 +29,7 @@
 
 ---
 
-# PRIORIDADE 1 — PEDIDOS DO JOÃO (SALA)
+# PRIORIDADE 1 — NA SALA
 
 ## WhatsApp caiu
 
@@ -145,7 +145,7 @@
 
 ---
 
-# PRIORIDADE 3 — PEDIDOS DO JOÃO (RUA)
+# PRIORIDADE 3 — NA RUA
 
 *Gravar em pontos conhecidos de Joinville, longe da clínica.*
 

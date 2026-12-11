@@ -21,6 +21,7 @@
 - **Duração:** em geral o vídeo precisa ter uns 10 segundos ou mais, inclusive os da Lia. Exceção que funciona: a pergunta curta de ~4 segundos, com a menina parada olhando pra câmera e uma frase só pra instigar ("Se você tivesse 2 minutos comigo, o que a gente faria?"), com duplo sentido mais +18. A Safira grava muito bem esse formato.
 - **Lia tem língua presa e dificuldade de decorar roteiro.** O vídeo dela precisa ser fácil de aprender (poucas falas, palavras fáceis, repetição, mais ação e expressão), mas não precisa ser curto.
 - **Safira acabou de chegar em Joinville:** em alguns vídeos dá pra tratá-la como "a nova" (ex.: a Kali explicando as coisas pra ela).
+- **Nos roteiros, nunca escrever de quem veio o pedido** ("o João pediu", "o Eduardo quer"). O documento serve pro João revisar e pras meninas saberem o que vão gravar; as seções levam só o tema (ex.: "WhatsApp", "Agendamento", "Na rua").
 - **As três sempre na mesma quantidade** (solos iguais e aparições iguais).
 - Roteiro tem que ter começo, meio e fim claros (nada "perdido" ou confuso).
 - Formato de entrega preferido: título · quem · duração, cenário em itálico, falas com o nome em negrito, sem legenda do post (a menos que peça).
