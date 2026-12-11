@@ -10,7 +10,7 @@
 - **Público de alto poder aquisitivo** (sessão na faixa de R$ 800): evitar referências que não combinam com esse cliente, como ônibus. Indústria pode aparecer de forma indireta, sem cara de "peão pobre".
 - **POVs são gravados com óculos Ray-Ban Meta** (visão em primeira pessoa de quem usa os óculos). Não é vlog.
 - **Lia: falas curtas e fáceis.** Ela tem dificuldade com falas longas e fala meio enrolado. Sempre dar pra ela vídeos simples, de fala e de ação (frases curtas, mais reação e expressão do que texto).
-- **Meta de gravação: 17 vídeos por gravação.** O que for gravado a mais é lucro. O roteiro precisa estar equilibrado entre as três, mas quando um vídeo é real (ex.: presente que a Lia ganhou de verdade) pode desequilibrar um pouco.
+- **Gravação a cada 15 dias. Mínimo de 17 vídeos por gravação** (15 pros 15 dias + 2 de gaveta). O que for gravado a mais é lucro. **Sempre entregar mais roteiros que o mínimo (entre 20 e 25)**, pra ter sobra caso algum roteiro não agrade ou alguma menina não queira gravar. O roteiro precisa estar equilibrado entre as três, mas quando um vídeo é real (ex.: presente que a Lia ganhou de verdade) pode desequilibrar um pouco.
 - **Ordem de prioridade na gravação:** primeiro os POVs, depois os solos (no mínimo 3 de cada menina), depois duplas e trio, por último reservas.
 - **As três sempre na mesma quantidade** (solos iguais e aparições iguais).
 - Roteiro tem que ter começo, meio e fim claros (nada "perdido" ou confuso).
