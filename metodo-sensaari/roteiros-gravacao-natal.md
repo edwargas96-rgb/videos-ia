@@ -1,14 +1,16 @@
 # Roteiros Sensaari Joinville
-**Gravação de Natal e Ano Novo · Kali, Safira e Lia**
+**Gravação de dezembro · Kali, Safira e Lia**
 
 ## Ordem de gravação
 
 **Mínimo: 17 vídeos.** Aqui tem 23. O que sair a mais vai pra gaveta.
 
-1. **Prioridade 1 — Na sala:** WhatsApp, agendamento, Natal e Ano Novo (vídeos 1 a 7)
+**Com data:** 8 (Feliz Natal, postar dia 25) · 7, 9 e 20 (Ano Novo). O resto pode ser postado quando quiser.
+
+1. **Prioridade 1 — Na sala:** WhatsApp, agendamento, fim de semana e Ano Novo (vídeos 1 a 7)
 2. **Prioridade 2 — Datas:** Feliz Natal e Feliz Ano Novo (vídeos 8 e 9)
 3. **Prioridade 3 — Na rua:** cartão com QR Code e "somos reais" (vídeos 10 a 13)
-4. **Prioridade 4 — Humor de fim de ano:** solos, duplas e trio (vídeos 14 a 23)
+4. **Prioridade 4 — Humor:** solos, duplas e trio (vídeos 14 a 23)
 
 | | Solos | Duplas | Com as três | Total |
 |---|---|---|---|---|
@@ -18,7 +20,7 @@
 
 **Antes de gravar, confirmar:**
 
-- Dias e horários de atendimento no Natal e no Ano Novo, pros textos dos vídeos 6 e 7.
+- Dias e horários de atendimento no Ano Novo, pro texto do vídeo 7.
 - Se a "surpresa" do QR Code é um brinde garantido pra quem achar (sorteio precisa de autorização).
 
 **Lembretes**
@@ -90,19 +92,19 @@
 - *A Kali chega perto da câmera e fala sussurrando:* **Kali:** "…e com discrição."
 - **Safira** (pra câmera): "Anotado."
 
-## Natal e Ano Novo
+## Fim de semana e Ano Novo
 
-### 6. Natal aqui
-**Safira e Lia · ~12s · gorro**
+### 6. Fim de semana aqui
+**Safira e Lia · ~12s**
 
-*As duas de gorro, sentadas no futon.*
+*As duas sentadas no futon.*
 
-- **Lia:** "Vai viajar no Natal?"
+- **Lia:** "Vai viajar no fim de semana?"
 - **Safira:** "Eu? Vou ficar aqui atendendo."
 - **Lia:** "Eu também."
-- **Safira** (pra câmera): "Então, se a ceia pesar…"
+- **Safira** (pra câmera): "Então, se a semana pesar…"
 - **Lia:** "A gente tá aqui."
-- *Na tela: "Atendimento no Natal: [confirmar dias e horário]. Agende pelo WhatsApp."*
+- *Na tela: "Atendimento também aos sábados e domingos. Agende pelo WhatsApp."*
 
 ### 7. Promessa de Ano Novo
 **Kali e Lia · ~15s**
@@ -194,62 +196,61 @@
 
 ---
 
-# PRIORIDADE 4 — HUMOR DE FIM DE ANO
+# PRIORIDADE 4 — HUMOR
 
 ## Solos
 
-### 14. Retrospectiva 2026
+### 14. Resumo da semana
 **Kali · ~15s**
 
-*A Kali está sentada no futon, falando pra câmera como quem apresenta um balanço do ano.*
+*A Kali está sentada no futon, falando pra câmera como quem apresenta um balanço.*
 
-- **Kali:** "Minha retrospectiva 2026."
-- **Kali:** "Dobrei umas três mil toalhas."
-- **Kali:** "Esquentei uns quinhentos litros de gel."
+- **Kali:** "Resumo da minha semana."
+- **Kali:** "Dobrei umas trezentas toalhas."
+- **Kali:** "Esquentei uns cinquenta litros de gel."
 - *(pausa)* **Kali:** "E ainda não aprendi a ficar séria." *(careta)*
 
-### 15. Amigo secreto da Kali
+### 15. O presente da Kali
 **Kali · ~10s · embrulho com uma meia**
 
 *A Kali está sentada no futon com um presente embrulhado.*
 
-- **Kali:** "Ganhei no amigo secreto!"
+- **Kali:** "Ganhei um presente da minha mãe!"
 - *Ela abre e tira uma meia.*
 - *(pausa, olha pra câmera)* **Kali:** "Meia."
-- **Kali:** "Terceiro ano seguido."
+- **Kali:** "Terceiro aniversário seguido."
 
-### 16. Promessas da Safira
+### 16. Meta da Safira
 **Safira · ~12s**
 
 *A Safira está em pé, se olhando no espelho da sala.*
 
-- **Safira:** "Promessa de Ano Novo: ser menos vaidosa."
+- **Safira:** "Minha meta da semana: ser menos vaidosa."
 - *Ela ajeita o cabelo, passa batom e se olha de novo.*
-- **Safira** (pra câmera): "…Começo em 2028."
+- **Safira** (pra câmera): "…Começo semana que vem."
 
-### 17. Look da ceia
+### 17. Look de hoje
 **Safira · ~10s · dois vestidos**
 
 *A Safira está em pé, segurando um vestido em cada mão na frente do corpo.*
 
-- **Safira:** "Look da ceia: esse…" *(levanta um)* "ou esse?" *(levanta o outro)*
+- **Safira:** "Look de hoje: esse…" *(levanta um)* "ou esse?" *(levanta o outro)*
 - **Safira** (piscadinha): "Comenta que eu uso o que ganhar."
 
-### 18. Clima de Natal
-**Lia · ~10s · pisca-pisca ou enfeite**
+### 18. Sala pronta
+**Lia · ~10s**
 
-*A Lia está na sala, pendurando um pisca-pisca ou um enfeite de Natal perto do futon.*
+*A Lia está arrumando a sala: estica a toalha no futon, ajeita o gel no cantinho e acende a luz do futon.*
 
-- *Ela termina de arrumar e liga as luzinhas.*
-- *Ela se senta no futon, olha a sala e depois olha pra câmera, sorrindo.*
-- **Lia:** "Agora sim. Natal."
+- *Ela termina, senta no futon, olha a sala e depois olha pra câmera, sorrindo.*
+- **Lia:** "Agora sim. Pode chegar."
 
-### 19. Meu pedido pra 2027
+### 19. Minha lista de desejos
 **Lia · ~12s · papel e caneta**
 
 *A Lia está sentada no futon, escrevendo num papelzinho e falando enquanto escreve.*
 
-- **Lia:** "Meu pedido pra 2027."
+- **Lia:** "Minha lista de desejos."
 - **Lia** (escrevendo): "Mais saúde…"
 - **Lia:** "Mais viagem…"
 - **Lia:** "E um pouco de sol em Joinville."
@@ -268,19 +269,19 @@
 - **Safira:** "E você vai de quê?"
 - **Kali** (pra câmera): "De uniforme. Vou trabalhar."
 
-### 21. Retrospectiva das duas
+### 21. O melhor e o pior de Joinville
 **Safira e Lia · ~15s**
 
 *As duas sentadas lado a lado no futon.*
 
-- **Safira:** "Melhor momento de 2026?"
-- **Lia:** "Ter vindo pra Joinville."
-- **Safira:** "O meu também." *(abraça a Lia)*
-- **Safira:** "E o pior?"
+- **Safira:** "Melhor coisa de Joinville?"
+- **Lia:** "Ter vindo pra cá."
+- **Safira:** "Pra mim também." *(abraça a Lia)*
+- **Safira:** "E a pior?"
 - **Lia:** "A chuva."
 - **Safira** (pra câmera): "Concordo."
 
-### 22. Previsão pra 2027
+### 22. Lendo a sorte
 **Kali e Lia · ~15s**
 
 *As duas no futon. A Kali segura a mão da Lia como se estivesse lendo a sorte.*
@@ -292,16 +293,16 @@
 
 ## Com as três
 
-### 23. Amigo secreto da Sensaari
-**As três · ~20s · papelzinho**
+### 23. Se eu fosse te dar um presente
+**As três · ~20s**
 
-*As três no futon, cada uma com um papelzinho.*
+*As três sentadas no futon.*
 
-- **Lia:** "Tirei a Safira."
+- **Lia:** "Se eu fosse dar um presente pra Safira…"
 - **Safira:** "Já sabe o que eu quero?"
 - **Lia:** "Espelho."
 - **Safira:** "Pra sala." *(pausa)* "No teto."
-- **Kali:** "Eu tirei a Lia. Vou te dar um despertador."
+- **Kali:** "E eu daria pra Lia um despertador."
 - **Lia:** "Eu nem atraso."
 - **Kali e Safira:** "Atrasa."
-- **Safira:** "E eu tirei a Kali. Vou te dar um microfone." *(pausa)* "Pra ela cantar longe da gente."
+- **Safira:** "E pra Kali, um microfone." *(pausa)* "Pra ela cantar longe da gente."
