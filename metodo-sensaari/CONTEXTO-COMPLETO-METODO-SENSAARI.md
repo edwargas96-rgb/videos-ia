@@ -13,8 +13,10 @@
 - Duplo sentido em dupla "Aguenta nós duas?" (Safira e Lia, sessão de quatro mãos).
 - Kali: "Fecha os olhos… e não ronca, por favor."
 - Série "Esse vídeo é pra você que…" (tímido, primeira vez, sem tempo, vergonha).
-- "O que vão pensar?" (três macaquinhos + prédio comercial com advogado, contador, dentista).
 - Técnico da Kali: "Você já recebeu uma massagem com os pés? É uma técnica adicional…"
+
+**Já gravados (não repetir):**
+- "O que vão pensar?" (três macaquinhos + prédio comercial) — gravado em dezembro/2026.
 
 ## 0. REGRAS DO USUÁRIO (ler antes de escrever qualquer roteiro)
 - **Nunca reclamar do cliente.** Nada de "cliente que chegue no horário", "cliente atrasado" ou qualquer fala que pareça crítica a cliente.
