@@ -1,5 +1,21 @@
 # CONTEXTO COMPLETO — MÉTODO SENSAARI (pra colar em outra conversa)
 
+## 0.1 PRA PRÓXIMA GRAVAÇÃO (anotado em 15/12/2026)
+**Vídeos mais contextualizados sobre os serviços novos, um vídeo de cada (não fazer tudo só de pé ou só de mão):**
+- **Massagem com os pés:** técnica adicional que dá pra incluir na sessão.
+- **Atendimento a mulheres:** até agora só atendiam homens; agora vão atender mulheres também.
+- **Massagem de casal.**
+- **Massagem com acompanhante:** a acompanhante (ex.: a mulher) fica na sala assistindo.
+
+**Ideias já aprovadas que ficaram pra próxima:**
+- Pergunta curta "Duas horas comigo… ou um Pix de mil reais?" (Safira; versão alternativa: "…ou uma semana de sol em Joinville?").
+- "Mãos ou pés?" (Safira) e "Quanto tempo você ficaria comigo?" (Lia).
+- Duplo sentido em dupla "Aguenta nós duas?" (Safira e Lia, sessão de quatro mãos).
+- Kali: "Fecha os olhos… e não ronca, por favor."
+- Série "Esse vídeo é pra você que…" (tímido, primeira vez, sem tempo, vergonha).
+- "O que vão pensar?" (três macaquinhos + prédio comercial com advogado, contador, dentista).
+- Técnico da Kali: "Você já recebeu uma massagem com os pés? É uma técnica adicional…"
+
 ## 0. REGRAS DO USUÁRIO (ler antes de escrever qualquer roteiro)
 - **Nunca reclamar do cliente.** Nada de "cliente que chegue no horário", "cliente atrasado" ou qualquer fala que pareça crítica a cliente.
 - **Não usar "Quem é mais provável de…"** e **nunca usar "Faz o J de… Joinville!"**.
