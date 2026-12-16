@@ -23,6 +23,7 @@
 - "O que vão pensar?" (três macaquinhos + prédio comercial) — gravado em dezembro/2026.
 
 ## 0. REGRAS DO USUÁRIO (ler antes de escrever qualquer roteiro)
+- **Mais vídeos com as três juntas.** Nos próximos lotes, aumentar a parte de vídeos em trio (sem deixar de ter os solos de cada uma).
 - **Sempre o meio-termo, em tudo:** nem pesado demais, nem bobo demais; nem propaganda, nem reclamação.
 - **Nunca reclamar do cliente.** Nada de "cliente que chegue no horário", "cliente atrasado" ou qualquer fala que pareça crítica a cliente.
 - **Não usar "Quem é mais provável de…"** e **nunca usar "Faz o J de… Joinville!"**.
