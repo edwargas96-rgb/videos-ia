@@ -7,6 +7,10 @@
 - **Massagem de casal.**
 - **Massagem com acompanhante:** a acompanhante (ex.: a mulher) fica na sala assistindo.
 
+**Recrutamento (chamar meninas pra trabalhar na Sensaari):**
+- Fazer alguns vídeos que chamem terapeutas pra trabalhar com a gente, de forma **indireta**: o vídeo é normal (humor, convivência, rotina) e só no finalzinho vem um "vem trabalhar com a gente" ou parecido.
+- **Nunca pode parecer que elas não gostam de trabalhar ali.** Nada de cansaço, reclamação ou "aqui é puxado". O tom é de lugar bom, leve e com amizade entre as três.
+
 **Ideias já aprovadas que ficaram pra próxima:**
 - Pergunta curta "Duas horas comigo… ou um Pix de mil reais?" (Safira; versão alternativa: "…ou uma semana de sol em Joinville?").
 - "Mãos ou pés?" (Safira) e "Quanto tempo você ficaria comigo?" (Lia).
@@ -19,6 +23,7 @@
 - "O que vão pensar?" (três macaquinhos + prédio comercial) — gravado em dezembro/2026.
 
 ## 0. REGRAS DO USUÁRIO (ler antes de escrever qualquer roteiro)
+- **Sempre o meio-termo, em tudo:** nem pesado demais, nem bobo demais; nem propaganda, nem reclamação.
 - **Nunca reclamar do cliente.** Nada de "cliente que chegue no horário", "cliente atrasado" ou qualquer fala que pareça crítica a cliente.
 - **Não usar "Quem é mais provável de…"** e **nunca usar "Faz o J de… Joinville!"**.
 - **Indústria/fábrica sempre de forma indireta:** piada com linguagem de peão (vale, turno, marmita, intervalo, bater o ponto, EPI, ônibus cedo), **sem dizer "o cliente trabalha na fábrica"**.
